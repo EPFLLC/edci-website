@@ -12,17 +12,18 @@
   },
   "contact": {
     "address": {
-      "line1": "Dist, Warqa Ibn Nawfal St, As Sinaiyah",
-      "city": "Al Duwadimi 17431",
-      "country": "Saudi Arabia",
-      "full": "Dist, Warqa Ibn Nawfal St, As Sinaiyah, Al Duwadimi 17431, Saudi Arabia"
+      "line1": "Al Sinaiyah Dist",
+      "city": "Al Duwadmi",
+      "country": "Kingdom of Saudi Arabia",
+      "full": "Al Sinaiyah Dist, Al Duwadimi, Kingdom of Saudi Arabia"
     },
     "hours": "Monday–Thursday & Saturday–Sunday: 8:00 AM – 5:00 PM (Closed Fridays)",
     "emails": {
       "primary": "info@edcisa.com"
     },
     "phones": {
-      "primary": "+966 54 965 2677"
+      "primary": "+966 55 4050 900",
+      "secondary": "+966 55 4050 900"
     }
   },
   "certifications": [
@@ -49,16 +50,41 @@
   ],
   "navigation": {
     "header": [
-      { "label": "Home", "href": "/" },
-      { "label": "About Us", "href": "/about-us" },
-      { "label": "Services & Products", "href": "/services", "hasDropdown": true },
-      { "label": "Contact", "href": "/contact" }
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "About Us",
+        "href": "/about-us"
+      },
+      {
+        "label": "Services & Products",
+        "href": "/services",
+        "hasDropdown": true
+      },
+      {
+        "label": "Contact",
+        "href": "/contact"
+      }
     ],
     "footerQuickLinks": [
-      { "label": "Home", "href": "/" },
-      { "label": "About Us", "href": "/about-us" },
-      { "label": "Services Overview", "href": "/services" },
-      { "label": "Contact Us", "href": "/contact" }
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "About Us",
+        "href": "/about-us"
+      },
+      {
+        "label": "Services Overview",
+        "href": "/services"
+      },
+      {
+        "label": "Contact Us",
+        "href": "/contact"
+      }
     ],
     "categoryLabels": {
       "converting": "Converting & Printing Services",

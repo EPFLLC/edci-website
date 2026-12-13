@@ -22,11 +22,17 @@
     },
     "/contact": {
       "title": "Contact Us",
-      "description": "Contact EDCI at Dist, Warqa Ibn Nawfal St, As Sinaiyah, Al Duwadimi 17431, Saudi Arabia, or call +966 54 965 2677. Open Mon–Thu & Sat–Sun, 8:00 AM – 5:00 PM."
+      "description": "Contact EDCI at Dist, Warqa Ibn Nawfal St, As Sinaiyah, Al Duwadimi 17431, Saudi Arabia, or call +966 55 4050 900. Open Mon–Thu & Sat–Sun, 8:00 AM – 5:00 PM."
     }
   },
   "legacyRouteRedirects": [
-    { "from": "/service", "to": "/services" },
-    { "from": "/service/", "to": "/services" }
+    {
+      "from": "/service",
+      "to": "/services"
+    },
+    {
+      "from": "/service/",
+      "to": "/services"
+    }
   ]
 }

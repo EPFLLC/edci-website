@@ -100,14 +100,14 @@
   },
   "aboutHighlight": {
     "eyebrow": "Who We Are",
-    "headline": "Industrial Packaging & Label Printing in Al Duwadimi",
-    "description": "Operating in the As Sinaiyah industrial area of Al Duwadimi, Saudi Arabia, EDCI (Expert Development Company for Industry) delivers self-adhesive labels, decorative label printing across various printing and coating processes, mono-layer printed film, and multi-layer film up to five layers.",
-    "certificationCallout": "Rated 5.0/5 on Maps from 4 reviews.",
+    "headline": "Total Packaging Solutions for GCC & Global Markets",
+    "description": "Located in Al Duwadimi, Kingdom of Saudi Arabia, EDCI (Expert Development Company for Industry) is an integrated packaging solution provider deploying cutting-edge rotogravure printing press lines up to 9-color printing (both sides) for lamination-grade films, foil substrates, labels, lids, laminates, and pouches.",
+    "certificationCallout": "One-stop flexible packaging unit for medium and small-scale industries under one roof.",
     "highlights": [
-      "Modern converting and printing machinery",
-      "ISO 22000 food safety compliance",
-      "Highly trained technical personnel",
-      "Dedicated technical consultation"
+      "Up to 9-color rotogravure printing (both sides)",
+      "Wrap around, shrink sleeve & self-adhesive labels",
+      "Mono-layer & multi-layer film up to 5 layers",
+      "Pre-cut embossed & pin-dot aluminium foil lids"
     ],
     "stats": [
       {
@@ -115,12 +115,12 @@
         "label": "Specialized Lines"
       },
       {
-        "value": "ISO 22000",
-        "label": "Food Safety Certified"
+        "value": "Up to 8 Cylinders",
+        "label": "Multi-Color Printing"
       },
       {
-        "value": "U.A.E.",
-        "label": "Umm Al Qaiwain Facility"
+        "value": "KSA",
+        "label": "Al Duwadimi, Riyadh Facility"
       }
     ],
     "cta": {
@@ -148,9 +148,9 @@
     },
     "counters": [
       {
-        "value": 500,
+        "value": 1000,
         "suffix": "+",
-        "label": "Clients"
+        "label": "Client's Products"
       },
       {
         "value": 100,
