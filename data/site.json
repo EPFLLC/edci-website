@@ -1,27 +1,28 @@
 {
   "brand": {
-    "name": "Expert Packaging Factory LLC",
-    "shortName": "Expert Packaging",
-    "tagline": "One-Stop solution for industrial packaging",
+    "name": "EDCI (Expert Development Company for Industry)",
+    "shortName": "EDCI",
+    "tagline": "Industrial Packaging & Label Printing Solutions",
     "logo": {
       "src": "/assets/images/logo.svg",
       "fullSrc": "/assets/images/full-logo.svg",
       "verticalSrc": "/assets/images/vertical-logo.svg",
-      "alt": "Expert Packaging Factory LLC Logo"
+      "alt": "EDCI (Expert Development Company for Industry) Logo"
     }
   },
   "contact": {
     "address": {
-      "line1": "New Industrial Area 1785",
-      "city": "Umm al Quwain",
-      "country": "U.A.E.",
-      "full": "New Industrial Area 1785, Umm al Quwain, U.A.E."
+      "line1": "Dist, Warqa Ibn Nawfal St, As Sinaiyah",
+      "city": "Al Duwadimi 17431",
+      "country": "Saudi Arabia",
+      "full": "Dist, Warqa Ibn Nawfal St, As Sinaiyah, Al Duwadimi 17431, Saudi Arabia"
     },
+    "hours": "Monday–Thursday & Saturday–Sunday: 8:00 AM – 5:00 PM (Closed Fridays)",
     "emails": {
-      "primary": "Info@expertpackaging.ae"
+      "primary": "info@edcisa.com"
     },
     "phones": {
-      "secondary": "+971 54 517 8722"
+      "primary": "+966 54 965 2677"
     }
   },
   "certifications": [
@@ -75,7 +76,7 @@
     "quickLinksTitle": "Quick Links",
     "servicesTitle": "Services & Products",
     "contactTitle": "Contact Information",
-    "copyright": "© 2026 Expert Packaging Factory LLC. All rights reserved."
+    "copyright": "© 2026 EDCI (Expert Development Company for Industry). All rights reserved."
   },
   "uiLabels": {
     "sidebarMenuTitle": "View Our Products & Services",

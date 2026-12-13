@@ -1,28 +1,28 @@
 {
-  "siteUrl": "https://expertpackaging.ae",
+  "siteUrl": "https://edcisa.com",
   "defaultMeta": {
-    "titleSuffix": " | Expert Packaging Factory LLC",
-    "defaultDescription": "ISO 22000 certified industrial and flexible packaging manufacturer in Umm Al Qaiwain, U.A.E. Specializing in rotogravure printing, H.S.L coating, lamination, die cutting, lidding, and labeling.",
+    "titleSuffix": " | EDCI",
+    "defaultDescription": "EDCI (Expert Development Company for Industry) in As Sinaiyah, Al Duwadimi, Saudi Arabia. Specializing in self-adhesive labels, decorative label printing, mono-layer printed film, and multi-layer flexible packaging up to five layers.",
     "defaultImage": "/assets/images/full-logo.svg",
     "ogType": "website",
     "twitterCard": "summary_large_image"
   },
   "routes": {
     "/": {
-      "title": "Expert Packaging Factory LLC | Industrial & Flexible Packaging U.A.E.",
-      "description": "One-stop solution for industrial packaging in Umm Al Qaiwain, U.A.E. ISO 22000 certified rotogravure printing, H.S.L coating, lamination, lidding, and labeling."
+      "title": "EDCI | Industrial Packaging & Label Printing in Al Duwadimi, Saudi Arabia",
+      "description": "EDCI (Expert Development Company for Industry) in As Sinaiyah, Al Duwadimi, Saudi Arabia. Self-adhesive labels, decorative label printing, mono-layer printed film, and multi-layer film up to five layers."
     },
     "/about-us": {
       "title": "About Us",
-      "description": "Learn about Expert Packaging Factory LLC in Umm Al Qaiwain, U.A.E. — providing world-class sustainable packaging solutions for SMEs and large enterprises."
+      "description": "Learn about EDCI (Expert Development Company for Industry) in As Sinaiyah, Al Duwadimi, Saudi Arabia — industrial packaging, label printing, and flexible film solutions."
     },
     "/services": {
-      "title": "Flexible Packaging Services & Products",
-      "description": "Explore our ISO 22000 certified flexible packaging services, quality standards, and manufacturing processes."
+      "title": "Packaging & Label Printing Services",
+      "description": "Explore EDCI's self-adhesive labels, decorative label printing, mono-layer printed film, and multi-layer flexible packaging up to five layers."
     },
     "/contact": {
       "title": "Contact Us",
-      "description": "Contact Expert Packaging Factory LLC at New Industrial Area 1785, Umm al Qaiwain, U.A.E., call +971 54 517 8722, or email Info@expertpackaging.ae."
+      "description": "Contact EDCI at Dist, Warqa Ibn Nawfal St, As Sinaiyah, Al Duwadimi 17431, Saudi Arabia, or call +966 54 965 2677. Open Mon–Thu & Sat–Sun, 8:00 AM – 5:00 PM."
     }
   },
   "legacyRouteRedirects": [
